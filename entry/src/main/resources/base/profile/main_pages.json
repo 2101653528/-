@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/SplashIndex",
+    "pages/MainIndex",
+    "pages/AddTaskPage",
+    "pages/AdvancedTodoPage",
+    "pages/AddAdvancedTodoPage",
+    "pages/EditAdvancedTodoPage"
+  ]
+}
